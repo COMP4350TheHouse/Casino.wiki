@@ -15,7 +15,7 @@ When the PR gets approved and you're ready to merge it:\
 ```git switch dev && git pull``` -> switches you back to develop and pulls to update it to the newest version\
 ```git switch -``` switches you back to your previous branch (can also use ```git switch [ticket#] - new-feature-branch```\
 ```git rebase -i dev``` rebases the feature branch onto the end of develop.\
-In the menu that pops up, pick the top commit, and squish the others into it. (you can also pick others if it makes sense to have them as separate commits)
+In the menu that pops up, pick the top commit, and squish the others into it. You can also pick others if it makes sense to have them as separate commits. \
 After successfully rebasing you should have 1 commit that contains all your changes. To push them up to the repo use:\
 ```git push --force-with-lease```\
 Merge your pull request and delete your feature branch from origin (GitHub repo)
