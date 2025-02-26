@@ -30,7 +30,7 @@
   - Main Casino  
     - Swap between main games  
     - Horse Racing, Roulette, Slots, Blackjack  
-  - Chat Room  
+  - Chat Room
 
 **Caelan**
 
@@ -66,7 +66,7 @@ TODO:
 
 - Start working on user stories and issues
 
-**23th of Jan (7:30)**
+**23rd of Jan (7:30)**
 
 Discussed docker and how to develop our program
 
@@ -76,21 +76,9 @@ Discussed docker and how to develop our program
   - One branch for Docker env  
   - Dev branch for ruby, work in docker container
 
-**Caelan**
-
-- 
-
 **Owen**
 
 - Explained the presentation
-
-**Michael**
-
-- 
-
-**Cole**
-
-- 
 
 **27th of Jan (4:00pm)**
 
@@ -184,3 +172,48 @@ Practiced slide deck twice & made minor changes
 - Resolved other small pull requests  
 - Discussed release plans  
 - Resolved merge conflicts for the casino hub merge request
+
+
+**21st of Feb (4:30pm)**
+
+- Merged casino lobby branch (\#39) with the developer branch  
+- Going over Niko and Owen’s horse racing branch:  
+  - Discussed linter (code style) issues regarding the changed files in the branch  
+  - Rename **speed** to **time to completion** for the horse randomization so that it makes it easier to understand what the variable does  
+  - Discussed how we get into the debug environment (*asked by Caelan*)  
+  - The controller/view path from the casino lobby to the horse racing page needs to be changed to fit with the horse racing pages new path name  
+- Niko, Owen and Michael (together) performed the rebase during the meeting to bring in the changes merged with dev to the horse racing branch  
+- Niko and Owen will go over linter problems today and on Sunday  
+- Closed the casino lobby issues on GitHub  
+- Lobby controllers path has been updated to properly move to the horse racing page
+
+**23rd of Feb (2:00pm)**
+
+- Going through the horse racing pull request and merging it in with the ‘dev’ branch during the meeting  
+- Deleted **home\_controller.rb** and the old index page for horse racing since it is no longer being used and contained duplicated code  
+- Fixing linting issues (*missing class header comments/description*) in the database migration files which deal with creating wagers  
+- Fixing runtime test error in the horse bidding controller to ensure all tests run together by deleting the horse bidding controller test since all bidding is done from the actual horse racing page  
+- Modifying the database horse migration files by moving code to a **seeds.rb** file which will generate the horses on database creation  
+- Adding a starting balance of roughly $1000 when creating a new user so that gamblers can begin playing games immediately  
+- Found bug/issue where the horse racing game will bring you back to the page even when you’re in the casino lobby  
+- Found bug when trying to delete a random horse after a horse racing run is complete  
+- Found bug where players could see other players bets during horse racing  
+- Added/uncommented last test case for the **lobby\_controller\_tests.rb** file  
+- More tests will be written for the horse racing page(s)  
+- Rebased all the changes for horse racing
+
+**26th of Feb (3:30pm)**
+
+- Going over/discussing the sequence diagram for the sprint 2 deadline, identifying and adding to the flow of the casino software.  
+- Looking over descriptions of the unit, integration, regression and acceptance tests and what still must be done in the testing plan \+ adding more to what is included in our test environment.  
+- **Sprint 3 Planning:**  
+  - We want an additional game done \+ the chat feature implemented for sprint 3, we want to do blackjack for sure this iteration, while potentially also implementing roulette.  
+  - We need to make a presentation for next tuesday (*March 4th*) which is the date of our technical seminar, we need to refurbish/work on what was created in sprint 2 (*updating UI, making it look more polished*)  
+  - Friday evening (*February 28th*) \+ Sunday afternoon (*March 2nd*) will be used to prepare for and add to our presentation. Idea is Caelan talks about rebasing, Michael and Cole talk about Ruby Scaffolding and Authentication, Niko and Owen talk about Ruby testing and fixtures.  
+  - **Niko:** Improve horse racing \+ roulette table game help  
+  - **Caelan:** Blackjack table game \+ lobby system  
+  - **Michael:** Blackjack table game \+ lobby system  
+  - **Owen:** Blackjack table game \+ lobby system, & chat feature  
+  - **Cole:** Roulette table game \+ blackjack afterwards  
+  - **Idea:** For blackjack, some games have a list of servers that you can join, the idea is that we set up servers similar to that?
+
