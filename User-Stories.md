@@ -18,8 +18,13 @@
 
 ## Roulette 
 ### User Stories
-- As a user, I want to be able to place outside bets in roulette, so that I can still win some money with an overall lower risk of losing.
-- As a user, I want to be able to place inside bets in roulette, so that I can risk losing more with the potential of a higher payout. 
+- As a user, I want to be able to place bets on wider odds in roulette, so that I can still win some money with an overall lower risk of losing.
+- As a user, I want to be able to place bets on narrower odds (eg. individual numbers) in roulette, so that I can risk losing more with the potential of a higher payout. 
+
+### Acceptance Testing
+- Logged in user on roulette page, place bet on red or black, roulette spin, win/lose based on outcome of spin.
+- Logged in user on roulette page, place bet on individual number/green, roulette spin, win/lose based on outcome of spin.
+- Logged in user on roulette page, place bet on multiple numbers, roulette spin, win/lose based on outcome of spin.
 
 ## Horse Racing
 ### User Stories
