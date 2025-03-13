@@ -20,21 +20,22 @@ The stakeholders of this project are players, the development team, and the eval
 
 1. Manage an account, be able to create an account using a simple Username and then login using that same account. This would store stats related to player and the games they’ve played.
 
-2. Ability to switch between casino games via a lobby system.
+2. A wallet system that allows users to bet any amount on games + persistence between games. Additionally, the user will be given an “allowance” wherein each day the user will be given 1000 of our fake currency to play with.
 
-3. A wallet system that allows users to bet any amount on games + persistence between games. Additionally, the user will be given an “allowance” wherein each day the user will be given 1000 of our fake currency to play with.
+3. Chat system with global chat when in the main lobby, and individual chats when in the specific games (horse racing, roulette, blackjack)
 
-4. Chat system with global chat when in the main lobby, and individual chats when in the specific games (horse racing, roulette, blackjack)
+4. Horse racing will select a fixed number of horses with chances of winning adding up to 1, the horses with lower % will offer higher payout.
 
-5. Horse racing will select a fixed number of horses with chances of winning adding up to 1, the horses with lower % will offer higher payout.
+5. Roulette will have a grace period for users to bet on specific numbers or colours and then will spin after the period ends
 
-6. Roulette will have a grace period for users to bet on specific numbers or colours and then will spin after the period ends
+6. Blackjack will be playing with a deck against 3-4 players concurrently. Each player will have a certain amount of time (15s) to decide before going on to each player. After all players have gone the AI will flip their card and draw until 17 or bust.
 
-7. Blackjack will be playing with a deck against 3-4 players concurrently. Each player will have a certain amount of time (15s) to decide before going on to each player. After all players have gone the AI will flip their card and draw until 17 or bust.
+## Capacity Features:
+-  20 users with a total of 200 requests per minute concurrently
 
-8. Leaderboard which will display the top users account balance and other related stats.
-
-9. Can handle 100 users with 1000 requests per minute concurrently.
+## Optional Features 
+- Leaderboard which will display the top users account balance and other related stats.
+- Ability to switch between casino games via a lobby system.
 
 ## Technologies
 
