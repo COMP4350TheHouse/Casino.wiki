@@ -1,17 +1,18 @@
 ## Account System
-As a new user, I want to be able to create an account in the casino, so that I can save my winnings and gaming stats when I no longer have time to play. (persistent data - create account)
-
-As a returning user, I want to be able to login with a username, so that I can continue gambling using my saved gaming stats and earned winnings. (persistent data - login)
+### User Stories
+- As a new user, I want to be able to create an account in the casino, so that I can save my winnings and gaming stats when I no longer have time to play. (persistent data - create account)
+- As a returning user, I want to be able to login with a username, so that I can continue gambling using my saved gaming stats and earned winnings. (persistent data - login)
 
 ## Lobby System
-As a user, I want to be able to switch between multiple games on the website, so that I can explore different gaming options without being stuck only playing the game I initially picked. (casino hub)
+### User Stories
+- As a user, I want to be able to switch between multiple games on the website, so that I can explore different gaming options without being stuck only playing the game I initially picked. (casino hub)
 
 ## Chat
-### User Stories:
+### User Stories
 - As a user, I want to be able to chat with other users across the whole site, so that I can socialize with other players and ask them what games they would recommend.
 - As a user, I want to be able to chat with other users at the same table as me, so that I can have an authentic gambling experience as if we were all really playing the same game. 
 
-### Acceptance Test:
+### Acceptance Test
 - Logged in user, open global chat, send message in chat, second user also logged in can see the message and respond.
 - Logged in user, navigate to game, open game chat, send message in chat, second user also logged in can see the message and respond.
 
