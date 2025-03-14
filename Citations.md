@@ -4,16 +4,16 @@ To reduce code clutter, the files that have code from these sources will link to
 
 # Roulette Board
 
-Page: https://codepen.io/dadas190/pen/BYpEOa
-Author: Dadas
-Date published: February 9th, 2018
-Date Accessed: March 4th, 2025
-Modified By: Cole Chuchmach
+* Page: https://codepen.io/dadas190/pen/BYpEOa
+* Author: Dadas
+* Date published: February 9th, 2018
+* Date Accessed: March 4th, 2025
+* Modified By: Cole Chuchmach
 
 # Roulette Spinner
 
-Page: https://codepen.io/pder/pen/WYrRQm
-Author: PDER
-Date published: November 7th, 2018
-Date Accessed: March 4th, 2025
-Modified By: Cole Chuchmach
+* Page: https://codepen.io/pder/pen/WYrRQm
+* Author: PDER
+* Date published: November 7th, 2018
+* Date Accessed: March 4th, 2025
+* Modified By: Cole Chuchmach
