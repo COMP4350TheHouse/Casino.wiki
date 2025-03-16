@@ -22,10 +22,6 @@ This document contains a list of our user stories and the related acceptance tes
 - Logged in user, navigate to game and place a winning bet, currency changes proportionally, navigate to a different game, see the same global wallet value as before.
 - Logged in user, navigate to account, see currency, next day, log in to website, see currency increase by daily allowance amount (1000$)
 
-## Lobby
-### User Stories
-- As a user, I want to be able to switch between multiple games on the website, so that I can explore different gaming options without being stuck only playing the game I initially picked. (casino hub)
-
 ## Chat
 ### User Stories
 - As a user, I want to be able to chat with other users across the whole site, so that I can socialize with other players and ask them what games they would recommend.
@@ -53,6 +49,10 @@ This document contains a list of our user stories and the related acceptance tes
 - As a user, I want to be able to make a multi-bet in horse racing, so that I can combine multiple horse predictions into a single wager and potentially win larger payouts.
 
 # Optional Features
+## Lobby
+### User Stories
+- As a user, I want to be able to switch between multiple games on the website, so that I can explore different gaming options without being stuck only playing the game I initially picked.
+
 ## Blackjack
 ### User Stories
 - As a user, I want to be able to hit or stand with my current hand in blackjack, so that I have the opportunity to strategize about my hand before the dealer gets to draw.
