@@ -38,6 +38,7 @@ The stakeholders of this project are players, the development team, and the eval
 - Leaderboard which will display the top users account balance and other related stats.
 - Blackjack will be playing with a deck against 3-4 players concurrently. Each player will have a certain amount of time (15s) to decide before going on to each player. After all players have gone the AI will flip their card and draw until 17 or bust.
 ## [User Stories](https://github.com/COMP4350TheHouse/Casino/wiki/User-Stories)
+Our User Stories can be found on their [wiki page](https://github.com/COMP4350TheHouse/Casino/wiki/User-Stories)
 ## Technologies
 
 - Ruby on rails
@@ -45,7 +46,6 @@ The stakeholders of this project are players, the development team, and the eval
 - Docker
 - Github Actions
 
- 
 
 ## Block Diagram:
 ![A block diagram representing our architecture](https://github.com/COMP4350TheHouse/Casino/blob/main/BlockDiagram.png "Block Diagram")
