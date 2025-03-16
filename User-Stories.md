@@ -1,3 +1,5 @@
+This document contains a list of our user stories and the related acceptance tests.
+
 ## Account System
 ### User Stories
 - As a new user, I want to be able to create an account in the casino, so that I can save my winnings and gaming stats when I no longer have time to play. (persistent data - create account)
