@@ -3,6 +3,16 @@
 - As a new user, I want to be able to create an account in the casino, so that I can save my winnings and gaming stats when I no longer have time to play. (persistent data - create account)
 - As a returning user, I want to be able to login with a username, so that I can continue gambling using my saved gaming stats and earned winnings. (persistent data - login)
 
+## Wallet
+### User Stories
+- As a user, I want to be able to use the currency to be global, so that I can win one game, and use that won concurrency to bet in another game. 
+- As a user, I want to be able to receive a daily allowance that I can use to gamble with in my favourite games.
+
+### Acceptance Test:
+- Logged in user, navigate to game and place bet, currency depletes, navigate to account, see my global wallet deplete.
+- Logged in user, navigate to game and place a winning bet, currency changes proportionally, navigate to a different game, see the same global wallet value as before.
+- Logged in user, navigate to account, see currency, next day, log in to website, see currency increase by daily allowance amount (1000$)
+
 ## Lobby
 ### User Stories
 - As a user, I want to be able to switch between multiple games on the website, so that I can explore different gaming options without being stuck only playing the game I initially picked. (casino hub)
@@ -33,6 +43,7 @@
 - As a user, I want to be able to bet on multiple horses in horse racing, so that I can increase my chances of winning by diversifying my bets.
 - As a user, I want to be able to make a multi-bet in horse racing, so that I can combine multiple horse predictions into a single wager and potentially win larger payouts.
 
+# Optional Features
 ## Blackjack
 ### User Stories
 - As a user, I want to be able to hit or stand with my current hand in blackjack, so that I have the opportunity to strategize about my hand before the dealer gets to draw.
@@ -45,6 +56,3 @@
 ### User Stories
 - As a user, I want to be able to see the other top players in the casino, so that I can try to beat other players currency count and win rates.
 
-## Wallet
-### User Stories
-- As a user, I want to be able to use the currency to be global, so that I can win one game, and use that won concurrency to bet in another game. 
