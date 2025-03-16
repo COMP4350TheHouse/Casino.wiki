@@ -215,5 +215,90 @@ Practiced slide deck twice & made minor changes
   - **Michael:** Blackjack table game \+ lobby system  
   - **Owen:** Blackjack table game \+ lobby system, & chat feature  
   - **Cole:** Roulette table game \+ blackjack afterwards  
-  - **Idea:** For blackjack, some games have a list of servers that you can join, the idea is that we set up servers similar to that?
+  - **Idea:** For blackjack, some games have a list of servers that you can join, the idea is that we set up servers similar to that?  
+    
+
+**28th of Feb (4:00pm)**
+
+- Team meeting for sprint 2 evaluation with the TA, 15 minutes late.  
+- Make it look not like the “*dark web*”, “it shouldn’t look like that, it looks like it's from the 1990s”, there is an “*objective*” way to make this look good apparently.  
+- Horse attributes should be added instead of just being completely random, that way you can identify how exactly the odds (*and winning amount*) is selected.  
+- Add a way to get to your wallet from the casino lobby.  
+- Literally just make it look good.  
+- Edit the HTML, CSS, etc., for the login, create an account, and horse racing page.  
+- README page per sprint, use fibonacci numbers for assigning/selecting time estimations, put the sequence diagram on github.  
+- Integration tests should be done for sprint 3, unit tests are ok for the second sprint.  
+- Move the horse racing UI stuff to the back end so that it is not “*implemented poorly*”.  
+- Said we found a “*loophole*” in the rubric when there was nothing mentioned as such.  
+- Said it didn’t work while we showed all completed features.  
+- Frontend and backend should be defined at the same time/complete at the same time.  
+  
+
+
+  
+**2nd of March  (2:00pm)**
+
+- Went over technical seminar presentation briefly  
+- Discussed TA meeting  
+- Discussed introducing a frontend to the application
+
+
+
+
+**3rd of March (2:00 pm)**
+
+- Practicing the presentation  
+- Editing slide to add a couple more minutes  
+  - Extra detail for scaffolding & tests  
+  - Added End slide  
+- Discussed switching over to vue.js and what that would entail  
+- Caelan provided a mini demo of Vue component in ruby  
+- Niko was convinced that vue might be the way  
+- Discussed what our meeting with the prof will entail
+
+**8th of March (12:30 pm)**
+
+- Owen did a demo for the chat feature by showcasing two different users talking to each other. Along with the global/lobby chat working between games.  
+- We want to change the chat background to be gray, with a lower opacity.  
+- Menu bar, sits above controllers, can access state but its hard  
+- Move partials into folders instead of everything being down the shared path  
+- Create a scheduler to handle regular updates for ruby  
+- Roulette looking good, works on firefox and chrome  
+- Micheal → Login, Signup Account Page CSS, Disable Security on Linter  
+- Caelan → Header & Lobby  
+- Owen & Niko → Horse Racing \<3   
+- Cole → Keep rocking it with roulette
+
+**11th of March (7:00 pm)**
+
+- Did evaluation of the other team’s technique seminars as a group.  
+- Owen is finishing the chat feature, then grinding horse racing w/ Niko starting Wednesday.  
+- Caelan provided touch ups to the lobby page, the game buttons, and the header.  
+- Cole made more changes to the roulette UI to fix the chip placement when refreshing or switching screen sizes.  
+- Cole will fix linter issues for the roulette controller tomorrow.  
+- Blackjack will be completed for sprint 4\.  
+- Add background music to the lobby, games, for sprint 4\.  
+- Sprint 3 will be moved until March 21st, with Sprint 4 being March 28th.
+
+
+**14th of March (10:00 am \- Crack of Dawn)**
+
+- Test currently failing, figuring out why  
+- Owen shows horse racing, very impressive 👨‍❤️‍💋‍👨  
+- Should we add Black Jack, maybe add craps  
+- Caelan & Micheal to help on Horse Racing front end  
+- Micheal to work on watching ads for extra balance  
+- Keep an eye on PR
+
+**16th of March (4:00pm Crack of the hour before the Evening)**
+
+- Agreeing on the name (The Bada Bing Casino)  
+- Michael will create a PR for his frontend branch into 100-horse racing  
+- Getting User Chat working for Roulette  
+  - PR up  
+- Don’t make changes to 100 horse racing until michael merges his changes  
+- If we can clean up 100 horse racing from all the commented out code it should be good to merge into dev.  
+- Owen’s changes that he would like to make for horse racing on Tuesday should be in a new branch off dev AFTER we get 100 horse racing merged  
+- Starting work on presentation  
+- Merged in User Chat
 
