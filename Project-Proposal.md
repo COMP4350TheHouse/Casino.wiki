@@ -28,11 +28,11 @@ The stakeholders of this project are players, the development team, and the eval
 
 5. Roulette will have a grace period for users to bet on specific numbers or colours and then will spin after the period ends
 
+### Feature-lite
+- Ability to switch between casino games via a lobby system.
+
 ## Capacity Features:
 -  20 users with a total of 200 requests per minute concurrently
-
-##Feature-lite
-- Ability to switch between casino games via a lobby system.
 
 ## Optional Features 
 - Leaderboard which will display the top users account balance and other related stats.
