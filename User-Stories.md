@@ -2,15 +2,22 @@ This document contains a list of our user stories and the related acceptance tes
 
 ## Account System
 ### User Stories
-- As a new user, I want to be able to create an account in the casino, so that I can save my winnings and gaming stats when I no longer have time to play. (persistent data - create account)
-- As a returning user, I want to be able to login with a username, so that I can continue gambling using my saved gaming stats and earned winnings. (persistent data - login)
+- As a new user, I want to be able to create an account in the casino, so that I can save my winnings when I no longer have time to play.
+- As a returning user, I want to be able to login with a username, so that I can continue gambling using my saved gaming stats and earned winnings.
+- As a logged in user, I want to be able to log out to ensure my account is not able to be used by others on my device.
+
+### Acceptance Test
+- New User to website, navigate to log in screen, click create account, enter info, create account, log in, navigate to account page to verify that account has been created.
+- Returning User (Logged out), Navigate to site, click log in, Verify able to log in with previously created account credentials.
+- Returning User (Not Logged out), Navigate to site, Verify still logged in as session data was saved from previous log in session.
+- Logged in User, click log out button, verify site no longer sees me as logged out, navigate away from and back to site, verify that session data is not saved and user is still logged out.
 
 ## Wallet
 ### User Stories
 - As a user, I want to be able to use the currency to be global, so that I can win one game, and use that won concurrency to bet in another game. 
 - As a user, I want to be able to receive a daily allowance that I can use to gamble with in my favourite games.
 
-### Acceptance Test:
+### Acceptance Test
 - Logged in user, navigate to game and place bet, currency depletes, navigate to account, see my global wallet deplete.
 - Logged in user, navigate to game and place a winning bet, currency changes proportionally, navigate to a different game, see the same global wallet value as before.
 - Logged in user, navigate to account, see currency, next day, log in to website, see currency increase by daily allowance amount (1000$)
