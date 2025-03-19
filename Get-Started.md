@@ -100,6 +100,7 @@ gem install rails
 bin/bundle install
 bin/rails db:create
 bin/rails db:migrate
+bin/rails db:seed
 ```
 
 This will install all required gems from the Gemfile, create the databases, and run all migrations.
