@@ -30,6 +30,8 @@ This document contains a list of our user stories and the related acceptance tes
 ### Acceptance Test
 - Logged in user, open global chat, send message in chat, second user also logged in can see the message and respond.
 - Logged in user, navigate to game, open game chat, send message in chat, second user also logged in can see the message and respond.
+- Logged in user, navigate to game, open game chat, send message in chat, second user also logged in on the lobby and cannot see the game chat message.
+- Logged in user, navigate to game, open global chat, send message in chat, second user also logged in on the lobby and can see and respond to the global chat message.
 
 ## Roulette 
 ### User Stories
