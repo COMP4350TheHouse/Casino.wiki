@@ -72,6 +72,7 @@ Acceptance Tests:
 | :---- | :---- |
 | Verify accounts | Test that you can navigate to a login page, create an account, and login. |
 | Verify horse race betting | Test that you can navuigate to a horse race and place a bet on a given horse. Verify that after the race the user is payed out the correct amount. |
+|Verify horse race reset|Verify that after a race has finished, the horses move back the the starting line and race again|
 
 Requirements:
 
