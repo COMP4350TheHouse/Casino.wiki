@@ -50,6 +50,12 @@ This document contains a list of our user stories and the related acceptance tes
 - As a user, I want to be able to bet on multiple horses in horse racing, so that I can increase my chances of winning by diversifying my bets.
 - As a user, I want to be able to make a multi-bet in horse racing, so that I can combine multiple horse predictions into a single wager and potentially win larger payouts.
 
+### Acceptance Tests
+| Verify horse race betting | Test that you can navigate to a horse race and place a bet on a given horse. Verify that after the race the user is payed out the correct amount |
+| Verify horse race reset | Verify that after a race has finished, the horses move back the the starting line and race again |
+
+
+
 # Optional Features
 ## Lobby
 ### User Stories
