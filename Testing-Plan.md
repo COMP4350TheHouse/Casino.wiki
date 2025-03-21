@@ -73,6 +73,7 @@ Acceptance Tests:
 | Verify accounts | Test that you can navigate to a login page, create an account, and login. |
 | Verify horse race betting | Test that you can navuigate to a horse race and place a bet on a given horse. Verify that after the race the user is payed out the correct amount. |
 |Verify horse race reset|Verify that after a race has finished, the horses move back the the starting line and race again|
+|Verify roulette| Verify that you can create a new user account or login using an existing account, then navigate to the roulette game page. After, place a bet on any cell type that you like and verify that the amount paid out matches what should be paid out given the winning number and your bet type.|
 
 Requirements:
 
