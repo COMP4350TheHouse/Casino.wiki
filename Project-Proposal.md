@@ -24,7 +24,7 @@ The stakeholders of this project are players, the development team, and the eval
 
 3. Chat system with global chat when in the main lobby, and individual chats when in the specific games (horse racing, roulette, blackjack)
 
-4. Horse racing will select a fixed number of horses with chances of winning adding up to 1, the horses with lower % will offer higher payout.
+4. Horse racing pay out wagers placed based on a dynamic horse race, payouts corresponding to first, top 2, or top 3 will be done.
 
 5. Roulette will have a grace period for users to bet on specific numbers or colours and then will spin after the period ends
 
