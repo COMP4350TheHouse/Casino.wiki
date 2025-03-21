@@ -52,6 +52,7 @@ This document contains a list of our user stories and the related acceptance tes
 
 ### Acceptance Tests
 * Test that you can navigate to a horse race and place a bet on a given horse. Verify that after the race the user is payed out the correct amount
+* Test that you can navigate to a horse race and place multiple bets on a given horse and a bet on a separate horse. Verify that after the race the user is payed out the correct amount for all wagers that hit or miss.
 * Verify that after a race has finished, the horses move back the the starting line and race again
 
 
