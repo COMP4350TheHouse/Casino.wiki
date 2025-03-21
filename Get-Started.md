@@ -158,6 +158,7 @@ docker compose build
 #### Pre-reqs
 Make sure you have the [`.env`](#environment) file, `docker-compose.yml`, and `init.sql` from the top level of the repo in a folder
 
+#### Running
 The database and web app can be run together in production mode by running
 
 ```sh
