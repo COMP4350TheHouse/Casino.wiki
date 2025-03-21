@@ -80,13 +80,13 @@ sudo gpasswd -a <username> docker
 To run the database on its own, use
 
 ```sh
-docker-compose up db
+docker compose up db
 ```
 
 It can be run in the background using the ```-d``` flag. To stop it, use
 
 ```sh
-docker-compose stop db
+docker compose stop db
 ```
 
 ## Web app
@@ -150,33 +150,36 @@ Note that the database must be running for this to work properly.
 To build the web app, run
 
 ```sh
-docker-compose build
+docker compose build
 ```
 
 ### Running in production
 
+#### Pre-reqs
+Make sure you have the [`.env`](#environment) file, `docker-compose.yml`, and `init.sql` from the top level of the repo in a folder
+
 The database and web app can be run together in production mode by running
 
 ```sh
-docker-compose up
+docker compose up
 ```
 
 or the web app can be run independently with
 
 ```sh
-docker-compose up web
+docker compose up web
 ```
 
 Either can be run in the background using the ```-d``` flag, and then stopped with
 
 ```sh
-docker-compose stop
+docker compose stop
 ```
 
 or
 
 ```sh
-docker-compose stop web
+docker compose stop web
 ```
 
 respectively.
