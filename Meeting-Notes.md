@@ -302,3 +302,17 @@ Practiced slide deck twice & made minor changes
 - Starting work on presentation  
 - Merged in User Chat
 
+**19th of March (4:00pm Crack of the hour before the Evening, Part 2\)**
+
+- Discussed how horse racing and roulette interact with each other in dev  
+  - Worked on debugging  
+- Fixed issues with tests  
+- Merged outstanding pull requests  
+- Made a soft-release to test continuous delivery  
+- Discussed and briefly tested running the server in a production environment
+
+**21st of March (10:00 am \- Crack of Dawn: The Sequel)**
+
+- Merged outstanding pull requests  
+- Pushed a release to finish sprint 3  
+- 
