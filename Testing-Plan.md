@@ -1,4 +1,5 @@
 
+
 ***Note that you can refine your testing plan as the project development goes. Keep the change log as follow:***
 
 *ChangeLog*
@@ -7,10 +8,11 @@
 | :---: | :---: | :---: | :---: |
 |  1 | 2025/02/07 | Caelan | Removed Extra Writing |
 | 2 | 2025/02/26 | Niko, Owen, Caelan, Cole | Added Tests to test methodology |
-|  |  |  |  |
+| 3 | 2025/03/17 | Cole | Added Roulette Tests test methodology |
 
 1. # **Introduction**
- **Scope**
+
+   1. ##  **Scope**
 
 The tests will encompass testing the individual games of our website, namely the logical features like betting, logging in, and selecting games  
 	
@@ -47,6 +49,7 @@ Unit Tests:
 | Feature Name | Tests |
 | :---- | :---- |
 | Horse Race Betting | Verify placing the various types of bets (Show, Place, Straight), verify betting & multi-betting on multiple horses, verify wager payout is working for all types of bets (Show, Place, Straight), verify wager does not payout when it shouldn’t for all types of bets, verify losing money on bad bets, verify destructions and creation of new horses, verify uniqueness of generated horses to one-another and pre-existing horses, verify betting & multi-betting on generated horses  |
+| Roulette | Verify user can login, and progress to the roulette page from the lobby, verify that the users balance appears on the roulette page, verify that the roulette countdown timer appears on the roulette page, verify that the roulette wheel appears on the roulette page, verify that the roulette board appears on the roulette page, verify that the user can select different bet amounts, verify that the user can place a bet on each cell type (*48 different choices*), verify that the user cannot bet more than their current balance, verify that a valid bet that wins pays out, verify that a valid bet that loses doesn’t payout. |
 | User Accounts | Verify users are created with valid parameters, verify users are not created with missing parameters, verify users are not created with invalid parameters, verify users are not created with duplicate username/email, verify user account balance is positive and properly formatted, verify user account balance can be modified, verify pages redirect if user not signed in |
 | Casino Lobby | Verify under construction tables exist in the lobby, verify horse racing table exists, verify under construction roulette table exists, verify under construction slots exists, arrive at casino lobby successfully, test logging out brings you to the new session page, verify horse racing button brings you to the betting/racing page. |
 
@@ -71,9 +74,9 @@ Acceptance Tests:
 | Test | Description |
 | :---- | :---- |
 | Verify accounts | Test that you can navigate to a login page, create an account, and login. |
-| Verify horse race betting | Test that you can navuigate to a horse race and place a bet on a given horse. Verify that after the race the user is payed out the correct amount. |
-|Verify horse race reset|Verify that after a race has finished, the horses move back the the starting line and race again|
-|Verify roulette| Verify that you can create a new user account or login using an existing account, then navigate to the roulette game page. After, place a bet on any cell type that you like and verify that the amount paid out matches what should be paid out given the winning number and your bet type.|
+| Verify horse race betting | Test that you can navigate to a horse race and place a bet on a given horse. Verify that after the race the user is paid out the correct amount. |
+| Verify horse race reset | Verify that after a race has finished, the horses move back the the starting line and race again |
+| Verify roulette | Verify that you can create a new user account or login using an existing account, then navigate to the roulette game page. After, place a bet on any cell type that you like and verify that the amount paid out matches what should be paid out given the winning number and your bet type. |
 
 Requirements:
 
