@@ -42,6 +42,6 @@ The JavaScript files that are used by "The Bada Bing Casino" follow common stand
 
 # Commenting & Documentation
 
-- Use JSDoc-style comments (**/ & ***/)for larger sections of code which have more complex logic.
+- Use JSDoc-style comments (**/ & ***/) for larger sections of code which have more complex logic that may be explained with inline comments.
 
-- Add inline comments (//) for simpler logic and smaller functions.
+- Add inline comments (//) for simpler logic, smaller functions, variables, and statements which may need further clarification.
