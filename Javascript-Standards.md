@@ -16,7 +16,7 @@ The JavaScript files that are used by "The Bada Bing Casino" follow common stand
 
 # Use Meaningful Variable Names
 
-- Avoid single-letter or ambiguous variable names (e.g., num, i, len should be more descriptive).
+- Avoid single-letter or ambiguous variable names when used outside of loops to allow for easier understanding of what the variable is trying to accomplish from name only.
 
 # Functions and Classes
 
