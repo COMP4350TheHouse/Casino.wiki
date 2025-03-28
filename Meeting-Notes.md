@@ -315,4 +315,49 @@ Practiced slide deck twice & made minor changes
 
 - Merged outstanding pull requests  
 - Pushed a release to finish sprint 3  
-- 
+- Tested production  
+- Checked the rubric for the sprint and compared what we have  
+- Prepared for TA meeting  
+- Discussed Sprint 4 and presentation
+
+**21st of March (4:00pm \- Crack of the Hour Before the Evening: Sprint 3 Episode)**
+
+- We are graded on the rest of our features, pushing and running from docker hub, and the unit and integration tests for our other features.  
+- Said the roulette and chat feature was cool. The Horse racing UI looks much better. “It’s silly in a funny way :D”. All features looked good to the TA.  
+- Showed TA where we can find the unit and integration tests.   
+- Showed TA that we pushed our app to DockerHub. Make sure the DockerHub container works by final submission.  
+- Make sure the instructions are completely understandable for everything (*us, TA, professor, etc*). Their machines should run the application.  
+- We’ll do a cold run of the application.  
+- After final submission, all projects are graded best to worst/ranked among the other projects, but it is not a limiting factor of the final grade for the project.  
+- Refactor, clean, and make the front end look good\! AVOID BUGS AND MAKE SURE THE APP STILL RUNS\!\!\!  
+- For roulette, set the bet payout to occur a little sooner for better feedback.
+
+**23rd of March (2:00pm \- Crack of the last week of the sprint)**
+
+- Ensuring everyone understands what tasks they are assigned to  
+- Get everyone to read through everyone's code  
+- Planning next meeting
+
+**26th of March (4pm)**
+
+- Niko shows off work (Applause\!)  
+- Getting PRs merged in
+
+**28th of March (9:45am Crack of Crack of Dawn)**
+
+- Reviewing our last PRs  
+  - Merging some of the last PRs  
+- Going over requirements  
+  - Need to do additional Load Testing for Chat  
+- Dry running our docker to verify that it is working  
+  - Worked fine, but needed a sudo 👍  
+- Going over Rubric to ensure we don’t lose dumb marks  
+- Planning to meet to prep Presentation  
+  - Sunday… 8:00 pm
+
+**28th of March (4:00pm \- Almost the Evening, Crack of the Hour Before: Sprint 4 Episode)**
+
+- Niko shared the load testing on roulette, horse racing, and chat features that was implemented for sprint 4\. Our TA mentioned to see if we could provide a table/log after the load testing was done so that the results are easier to understand.  
+- Caelan shared how we use **brakeman** for our security analysis in the CI pipeline. Shows how it checks for cross-site scripting, no SQL injection, sanitizing input, etc.  
+- Make sure documentation is up-to-date so that it works for the TA and the Prof.  
+- Final deliverable due date is April 18th.
