@@ -10,7 +10,7 @@
 
 ## Project summary and vision
 
-Our project vision is to create an online “casino” website. This website will allow users to play casino games using an online currency (no real cash equivalent). The currency will be able to be used across all different games with users being able to use their username to save a profile that maintains a persistent currency amount.  Additionally, to create an increased sense of community and realism we will have a global chat feature which allows users to talk amongst themselves.
+Our project vision is to create an online “casino” website. This website will allow users to play casino games using an online currency. The currency will be able to be used across all different games with users being able to save a profile that maintains a persistent currency amount.  Additionally, to create an increased sense of community and realism we will have a global chat feature which allows users to talk amongst themselves.
 
 We want to create a platform where users can enjoy gambling our fake currency, feel a sense of community, and experience friendly competition.
 
